@@ -1,6 +1,6 @@
 # This is the Course Outline
  
-**The Complete Generative AI Engineering Bootcamp: Build & Deploy Autonomous AI Agents**
+**Gen Ai Course Outline**
  
 📄 [Download the course outline (PDF)](https://drive.google.com/file/d/16JwrH-0Z00k9xiBYWJNj729rMkj_3NxJ/view?usp=sharing)
 
