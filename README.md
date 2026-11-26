@@ -1,4 +1,12 @@
+# This is the Course Outline
+ 
+**The Complete Generative AI Engineering Bootcamp: Build & Deploy Autonomous AI Agents**
+ 
+📄 [Download the course outline (PDF)](https://drive.google.com/file/d/16JwrH-0Z00k9xiBYWJNj729rMkj_3NxJ/view?usp=sharing)
+
 Lecture01 Notes: 
+
+
 Lecture02 Notes: https://www.notion.so/Lecture-02-Write-our-first-code-2c0a9af81c9880fe854debfe340a9b79?source=copy_link 
 
 
